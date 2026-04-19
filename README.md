@@ -1,4 +1,4 @@
-# Hi, I'm Kipkemoi Philipe👋
+# Hi, I'm Kipkemoi Philip👋
 
 I'm a fullstack developer passionate about building clean, production-ready web applications. I also offer **debugging services** and actively **volunteer** to help developers solve problems and grow their skills.
 
